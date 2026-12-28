@@ -6,4 +6,5 @@ h1{font-size:clamp(42px,10vw,82px);line-height:1;margin:0;font-weight:800}h2{fon
 footer{margin-top:32px;font-size:14px;opacity:.75}label{display:block;font-weight:800;margin:16px 0 6px}input,select,textarea{width:100%;box-sizing:border-box;font:inherit;padding:14px;border-radius:10px;border:1px solid #8a7a80;background:var(--c);color:var(--t)}
 form .btn{width:100%;border:0;cursor:pointer;font:800 16px Archivo,sans-serif}form{max-width:560px}
 .wa{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));background:#25D366;color:#06210f;font-weight:800;text-decoration:none;padding:14px 20px;border-radius:99px;box-shadow:0 4px 16px #0008}
-footer{padding-bottom:70px}
+footer{padding-bottom:70px} .c:has(.btn-plano){display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.c .btn-plano{margin:auto 0 0}
